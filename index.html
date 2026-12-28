@@ -138,6 +138,14 @@ button[disabled]{opacity:.6}
 footer{padding:36px 0 calc(100px + env(safe-area-inset-bottom));font-size:12px;color:var(--faint)}
 footer b{color:var(--ink);font-weight:500}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px max(16px,env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom));background:rgba(247,246,243,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px}
+.steps{list-style:none;counter-reset:s;margin-top:22px;display:grid;gap:12px}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 18px 60px}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:18px;width:28px;height:28px;border-radius:50%;background:var(--sage);color:#fff;font:700 14px/28px var(--sans);text-align:center}
+.steps b{font-weight:500;font-size:16px}
+.steps p{margin-top:6px;font-size:14px;color:var(--sub);font-weight:300;line-height:1.6}
+.steps em{font-style:normal;color:var(--ink);font-weight:500}
+.sbtn{display:inline-block;margin-top:10px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font:500 14px var(--sans)}
+.sbtn.main{background:var(--sage);border-color:var(--sage);color:#fff}
 .btn.b-kakao{background:#FEE500;color:#191919}
 .btns .b-kakao{grid-column:1/-1}
 .bar .btn{padding:14px 8px}
@@ -219,6 +227,23 @@ footer b{color:var(--ink);font-weight:500}
       </div>
     </div>
     <p class="note">● 구직자 = 주 훈련대상 실업 &nbsp;● 재직자 = 주 훈련대상 근로 (고용24 기준)</p>
+  </div>
+</section>
+
+<section class="sec" id="apply" style="padding-top:24px">
+  <div class="in">
+    <div class="eye">How to apply</div>
+    <h2>국비 수업 신청 방법</h2>
+    <p class="lead">고용24에서 4단계면 끝나요. 막히면 언제든 전화·카톡 주세요.</p>
+    <ol class="steps">
+      <li><b>내일배움카드 준비</b><p>카드가 없으면 고용24에서 <em>국민내일배움카드 → 카드 신청</em>을 먼저 해 주세요. 발급까지 시간이 걸릴 수 있어요.</p>
+        <a class="sbtn" href="https://www.work24.go.kr" target="_blank" rel="noopener">고용24 바로가기</a></li>
+      <li><b>고용24에서 '미아트미용학원' 검색</b><p>훈련과정 검색 칸에 <em>미아트미용학원</em>을 입력하면 우리 학원 과정이 나와요. 아래 버튼을 누르면 검색된 화면으로 바로 가요.</p>
+        <a class="sbtn main" href="https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf0.do?searchYn=Y&amp;keywordType=1&amp;keyword=%EB%AF%B8%EC%95%84%ED%8A%B8%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90&amp;keywordTrngNm=%EB%AF%B8%EC%95%84%ED%8A%B8%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90" target="_blank" rel="noopener">고용24에서 미아트 과정 보기</a></li>
+      <li><b>원하는 과정 골라 '수강신청'</b><p>과정을 눌러 내용 확인 후 <em>수강신청</em> 버튼을 눌러 주세요. 로그인과 카드가 필요해요.</p></li>
+      <li><b>학원 확인 후 등록 완료</b><p>신청이 들어오면 학원에서 연락드려 상담하고 등록을 확정해요.</p></li>
+    </ol>
+    <p class="note">어떤 과정을 신청할지 모르겠다면 신청 전에 먼저 상담받으세요.</p>
   </div>
 </section>
 
