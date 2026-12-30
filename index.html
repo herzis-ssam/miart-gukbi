@@ -149,6 +149,22 @@ footer b{color:var(--ink);font-weight:500}
 .btn.b-kakao{background:#FEE500;color:#191919}
 .btns .b-kakao{grid-column:1/-1}
 .bar .btn{padding:14px 8px}
+.badge{display:inline-block;margin-top:12px;background:var(--sage);color:#fff;font:500 13px var(--sans);padding:5px 12px;border-radius:99px}
+.lead b.hl{color:var(--ink);font-weight:500}
+.sup{margin-top:18px;background:var(--sage-l);border-radius:14px;padding:16px}
+.sup b{font:700 16px var(--sans);color:var(--sage)}
+.sup p{margin-top:6px;font-size:13.5px;color:var(--sub);line-height:1.65}
+.sup em{font-style:normal;color:var(--ink);font-weight:500}
+.row.c{display:block;padding:18px 2px}
+.rh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.rh .t{flex:0 0 auto;margin-top:2px}
+.scs{margin-top:8px;display:grid;gap:4px}
+.sc{display:block;font-size:12.5px;color:var(--sub);background:var(--paper);border-radius:8px;padding:5px 10px}
+.pr{margin-top:10px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px}
+.pr .tot{font-size:12.5px;color:var(--faint)}
+.pr .me{font-size:13px;color:var(--sub)}
+.pr .me b{font:700 16px var(--sans);color:var(--ink)}
+.pr .nt{flex-basis:100%;font-size:11.5px;color:var(--faint)}
 </style>
 </head>
 <body>
@@ -162,6 +178,7 @@ footer b{color:var(--ink);font-weight:500}
   <div class="in">
     <div class="ph"><img src="img/hero.jpg" alt="" fetchpriority="high"><span class="cap">* 연출 이미지</span></div>
     <div class="eye" style="margin-top:32px">2027 국비 미용 과정</div>
+    <span class="badge">국비 최대 100% 지원</span>
     <h1 style="margin-top:10px">내일배움카드로<br><span>미용 배우기</span></h1>
     <p class="lead">자격증부터 커트 실무, 재직자 과정까지.<br>성남 야탑 미아트미용학원</p>
     <p class="who">허지스쌤 · 미용 29년째 · 교육 20년 · 미용경영학 박사</p>
@@ -176,7 +193,8 @@ footer b{color:var(--ink);font-weight:500}
   <div class="in">
     <div class="eye">Courses</div>
     <h2>2027 국비 인정 과정 17개</h2>
-    <p class="lead">국비 지원 여부와 본인 부담금은 상담 때 안내해 드려요.</p>
+    <p class="lead">과정마다 총 훈련비와 <b class="hl">자부담 최대 금액</b>을 적어 두었어요.</p>
+    <div class="sup"><b>국비 최대 100% 지원</b><p>적힌 자부담은 가장 많이 낼 때 금액이에요. 내일배움카드 대상과 조건에 따라 지원이 늘어나고, <em>100% 지원받으면 자부담 0원</em>이에요. 내 지원 금액은 상담 때 정확히 알려드려요.</p></div>
 
     <div class="tabs" role="tablist" aria-label="과정 묶음">
       <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">자격증 3</button>
@@ -188,44 +206,44 @@ footer b{color:var(--ink);font-weight:500}
     <div class="panel" id="p1" role="tabpanel" aria-labelledby="t1">
       <div class="pv"><img src="img/t_cert.jpg" alt="" loading="lazy"><span class="cap">* 연출 이미지</span></div>
       <div class="list">
-        <div class="row"><div><h3>이용사 국가자격증 취득과정</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>미용사(일반)국가자격증취득과정</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>미용사(네일)국가자격증취득과정</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
+        <div class="row c"><div class="rh"><h3>이용사 국가자격증 취득과정</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">270시간 · 68일 · 하루 4시간 · 주 5일 · 오전/오후</span><span class="sc">270시간 · 78일 · 하루 3.5시간 · 주 3일(화·수·목) · 저녁</span></div><div class="pr"><span class="tot">총 훈련비 1,746,900원</span><span class="me">자부담 최대 <b>611,420원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>미용사(일반)국가자격증취득과정</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">310시간 · 78일 · 하루 4시간 · 주 5일 · 오전/오후</span><span class="sc">310시간 · 89일 · 하루 3.5시간 · 주 3일(월·화·수) · 저녁</span></div><div class="pr"><span class="tot">총 훈련비 2,005,700원</span><span class="me">자부담 최대 <b>702,000원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>미용사(네일)국가자격증취득과정</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">280시간 · 70일 · 하루 4시간 · 주 5일 · 오전</span><span class="sc">280시간 · 70일 · 하루 4시간 · 주 5일 · 오후</span><span class="sc">280시간 · 80일 · 하루 3.5시간 · 주 4일(월~목) · 야간</span></div><div class="pr"><span class="tot">총 훈련비 1,811,600원</span><span class="me">자부담 최대 <b>634,060원</b></span></div></div>
       </div>
     </div>
 
     <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
       <div class="pv"><img src="img/t_practice.jpg" alt="" loading="lazy"><span class="cap">* 연출 이미지</span></div>
       <div class="list">
-        <div class="row"><div><h3>헤어 실기시험 향상과정(퍼머넌트&amp;커트)</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>이용사 실기시험 향상과정(정발&amp;아이론펌)</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>헤어미용 실무과정</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>[이용사]남성커트과정(기초컷&amp;트렌드컷&amp;바버컷)</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>이용사 실무과정[남성컷&amp;남성펌&amp;염색&amp;스타일링]</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>헤어 미용커트 실무과정</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>가발 붙임머리(익스텐션) 디자인 과정</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>네일아트 살롱반(네일디자인)</h3><span class="t job">구직자</span></div><span class="q">상담 문의</span></div>
+        <div class="row c"><div class="rh"><h3>헤어 실기시험 향상과정(퍼머넌트&amp;커트)</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">48시간 · 12일 · 하루 4시간 · 주 5일</span></div><div class="pr"><span class="tot">총 훈련비 310,560원</span><span class="me">자부담 최대 <b>108,700원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>이용사 실기시험 향상과정(정발&amp;아이론펌)</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">80시간 · 20일 · 하루 4시간 · 주 5일</span></div><div class="pr"><span class="tot">총 훈련비 517,600원</span><span class="me">자부담 최대 <b>181,160원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>헤어미용 실무과정</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">240시간 · 60일 · 하루 4시간 · 주 5일</span></div><div class="pr"><span class="tot">총 훈련비 1,552,800원</span><span class="me">자부담 최대 <b>543,480원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>[이용사]남성커트과정(기초컷&amp;트렌드컷&amp;바버컷)</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">80시간 · 20일 · 하루 4시간 · 주 5일</span></div><div class="pr"><span class="tot">총 훈련비 517,600원</span><span class="me">자부담 최대 <b>181,160원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>이용사 실무과정[남성컷&amp;남성펌&amp;염색&amp;스타일링]</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">160시간 · 40일 · 하루 4시간 · 주 5일</span></div><div class="pr"><span class="tot">총 훈련비 1,035,200원</span><span class="me">자부담 최대 <b>362,320원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>헤어 미용커트 실무과정</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">140시간 · 35일 · 하루 4시간 · 주 5일</span></div><div class="pr"><span class="tot">총 훈련비 905,800원</span><span class="me">자부담 최대 <b>317,030원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>가발 붙임머리(익스텐션) 디자인 과정</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">40시간 · 10일 · 하루 4시간 · 주 1일</span></div><div class="pr"><span class="tot">총 훈련비 258,800원</span><span class="me">자부담 최대 <b>77,640원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>네일아트 살롱반(네일디자인)</h3><span class="t job">구직자</span></div><div class="scs"><span class="sc">40시간 · 10일 · 하루 4시간 · 주 5일</span></div><div class="pr"><span class="tot">총 훈련비 258,800원</span><span class="me">자부담 최대 <b>77,640원</b></span></div></div>
       </div>
     </div>
 
     <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
       <div class="pv"><img src="img/t_worker.jpg" alt="" loading="lazy"><span class="cap">* 연출 이미지</span></div>
       <div class="list">
-        <div class="row"><div><h3>남성숏컷 클리퍼과정</h3><span class="t work">재직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>여성 베이직 커트과정</h3><span class="t work">재직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>헤어염색실무과정</h3><span class="t work">재직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>[재직자] 레이디스 컷 과정</h3><span class="t work">재직자</span></div><span class="q">상담 문의</span></div>
-        <div class="row"><div><h3>헤어 업스타일 &amp; 스타일링 과정</h3><span class="t work">재직자</span></div><span class="q">상담 문의</span></div>
+        <div class="row c"><div class="rh"><h3>남성숏컷 클리퍼과정</h3><span class="t work">재직자</span></div><div class="scs"><span class="sc">39시간 · 10일 · 하루 4시간 · 주 5일</span><span class="sc">39시간 · 14일 · 하루 3시간 · 주 2일 · 저녁</span></div><div class="pr"><span class="tot">총 훈련비 252,330원</span><span class="me">자부담 최대 <b>88,320원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>여성 베이직 커트과정</h3><span class="t work">재직자</span></div><div class="scs"><span class="sc">39시간 · 10일 · 하루 4시간 · 주 3일</span></div><div class="pr"><span class="tot">총 훈련비 252,330원</span><span class="me">자부담 최대 <b>88,320원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>헤어염색실무과정</h3><span class="t work">재직자</span></div><div class="scs"><span class="sc">60시간 · 20일 · 하루 3시간 · 주 2일</span></div><div class="pr"><span class="tot">총 훈련비 388,200원</span><span class="me">자부담 최대 <b>116,460원</b></span></div></div>
+        <div class="row c"><div class="rh"><h3>[재직자] 레이디스 컷 과정</h3><span class="t work">재직자</span></div><div class="scs"><span class="sc">84시간 · 12일 · 하루 7시간 · 주 2일 · 오전</span></div><div class="pr"><span class="tot">수강료 1,900,000원</span><span class="me">자부담 <b>1,356,520원</b></span><span class="nt">국비 인정 훈련비 543,480원 · 나머지는 자부담</span></div></div>
+        <div class="row c"><div class="rh"><h3>헤어 업스타일 &amp; 스타일링 과정</h3><span class="t work">재직자</span></div><div class="scs"><span class="sc">39시간 · 12일 · 하루 4시간 · 오전</span></div><div class="pr"><span class="tot">총 훈련비 252,330원</span><span class="me">자부담 최대 <b>88,320원</b></span></div></div>
       </div>
     </div>
 
     <div class="panel" id="p4" role="tabpanel" aria-labelledby="t4" hidden>
       <div class="pv"><img src="img/t_startup.jpg" alt="" loading="lazy"><span class="cap">* 연출 이미지</span></div>
       <div class="list">
-        <div class="row"><div><h3>염색방 창업과정(염색및두피&amp;모발케어)</h3><span class="t work">재직자</span></div><span class="q">상담 문의</span></div>
+        <div class="row c"><div class="rh"><h3>염색방 창업과정(염색및두피&amp;모발케어)</h3><span class="t work">재직자</span></div><div class="scs"><span class="sc">60시간 · 20일 · 하루 3시간 · 주 2일</span></div><div class="pr"><span class="tot">총 훈련비 388,200원</span><span class="me">자부담 최대 <b>116,460원</b></span></div></div>
       </div>
     </div>
-    <p class="note">● 구직자 = 주 훈련대상 실업 &nbsp;● 재직자 = 주 훈련대상 근로 (고용24 기준)</p>
+    <p class="note">※ 자부담은 최대 금액 기준이며, 지원 대상에 따라 0원까지 줄어들어요.<br>● 구직자 = 주 훈련대상 실업 &nbsp;● 재직자 = 주 훈련대상 근로 (고용24 기준)</p>
   </div>
 </section>
 
@@ -291,7 +309,7 @@ footer b{color:var(--ink);font-weight:500}
     <h2>자주 묻는 질문</h2>
     <div style="margin-top:16px">
       <details><summary>미용을 처음 배워도 괜찮을까요?</summary><p>괜찮아요. 처음이시면 자격증 과정부터 상담해 드려요.</p></details>
-      <details><summary>비용은 얼마인가요?</summary><p>국비 지원 여부와 본인 부담금이 과정과 상황마다 달라 상담 때 정확히 안내해 드려요.</p></details>
+      <details><summary>비용은 얼마인가요?</summary><p>과정 목록에 과정마다 총 훈련비와 자부담 최대 금액을 적어 두었어요. 국비는 최대 100%까지 지원돼, 대상에 따라 자부담이 0원일 수도 있어요. 내 지원 금액은 상담 때 정확히 안내해 드려요.</p></details>
       <details><summary>내일배움카드는 어떻게 신청하나요?</summary><ol><li>고용24(work24.go.kr)에서 카드 신청</li><li>카드 받기</li><li>미아트 상담으로 과정 고르기</li><li>고용24에서 수강 신청 → 개강</li></ol></details>
     </div>
   </div>
